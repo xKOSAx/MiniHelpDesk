@@ -1,0 +1,465 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+
+<ContentPage
+    x:Class="MiniHelpDesk.MainPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:models="clr-namespace:MiniHelpDesk.Models"
+    Title="Mini HelpDesk"
+    BackgroundColor="#F1F4F9">
+
+    <ContentPage.Resources>
+
+        <Style TargetType="Label">
+            <Setter Property="TextColor" Value="#243247"/>
+        </Style>
+
+        <Style TargetType="Entry">
+            <Setter Property="TextColor" Value="#243247"/>
+            <Setter Property="PlaceholderColor" Value="#8994A5"/>
+            <Setter Property="BackgroundColor" Value="#F7F9FC"/>
+            <Setter Property="HeightRequest" Value="48"/>
+        </Style>
+
+        <Style TargetType="Editor">
+            <Setter Property="TextColor" Value="#243247"/>
+            <Setter Property="PlaceholderColor" Value="#8994A5"/>
+            <Setter Property="BackgroundColor" Value="#F7F9FC"/>
+        </Style>
+
+        <Style TargetType="Picker">
+            <Setter Property="TextColor" Value="#243247"/>
+            <Setter Property="TitleColor" Value="#8994A5"/>
+            <Setter Property="BackgroundColor" Value="#F7F9FC"/>
+            <Setter Property="HeightRequest" Value="48"/>
+        </Style>
+
+    </ContentPage.Resources>
+
+    <ScrollView>
+        <VerticalStackLayout Padding="25" Spacing="22">
+
+            <!-- NAGŁÓWEK -->
+
+            <Grid ColumnDefinitions="*,Auto">
+
+                <VerticalStackLayout Spacing="4">
+
+                    <Label
+                        Text="MINI HELPDESK"
+                        FontSize="30"
+                        FontAttributes="Bold"
+                        TextColor="#243247"/>
+
+                    <Label
+                        Text="System obsługi zgłoszeń technicznych"
+                        FontSize="14"
+                        TextColor="#758195"/>
+
+                </VerticalStackLayout>
+
+                <Border
+                    Grid.Column="1"
+                    BackgroundColor="#315EAA"
+                    StrokeThickness="0"
+                    Padding="14"
+                    StrokeShape="RoundRectangle 10"
+                    VerticalOptions="Center">
+
+                    <Label
+                        Text="HELP DESK"
+                        TextColor="White"
+                        FontSize="12"
+                        FontAttributes="Bold"/>
+
+                </Border>
+
+            </Grid>
+
+            <!-- LICZNIKI -->
+
+            <Grid ColumnDefinitions="*,*" ColumnSpacing="15">
+
+                <Border
+                    Grid.Column="0"
+                    BackgroundColor="White"
+                    Padding="20"
+                    Stroke="#E1E6EF"
+                    StrokeThickness="1"
+                    StrokeShape="RoundRectangle 14">
+
+                    <VerticalStackLayout Spacing="7">
+
+                        <Label
+                            Text="WSZYSTKIE ZGŁOSZENIA"
+                            FontSize="11"
+                            FontAttributes="Bold"
+                            TextColor="#758195"/>
+
+                        <Label
+                            Text="{Binding TotalTickets}"
+                            FontSize="32"
+                            FontAttributes="Bold"
+                            TextColor="#315EAA"/>
+
+                    </VerticalStackLayout>
+
+                </Border>
+
+                <Border
+                    Grid.Column="1"
+                    BackgroundColor="White"
+                    Padding="20"
+                    Stroke="#E1E6EF"
+                    StrokeThickness="1"
+                    StrokeShape="RoundRectangle 14">
+
+                    <VerticalStackLayout Spacing="7">
+
+                        <Label
+                            Text="NIEZAKOŃCZONE"
+                            FontSize="11"
+                            FontAttributes="Bold"
+                            TextColor="#758195"/>
+
+                        <Label
+                            Text="{Binding OpenTickets}"
+                            FontSize="32"
+                            FontAttributes="Bold"
+                            TextColor="#E58A32"/>
+
+                    </VerticalStackLayout>
+
+                </Border>
+
+            </Grid>
+
+            <!-- FORMULARZ I LISTA -->
+
+            <Grid
+                ColumnDefinitions="350,*"
+                ColumnSpacing="20">
+
+                <!-- FORMULARZ -->
+
+                <Border
+                    Grid.Column="0"
+                    BackgroundColor="White"
+                    Padding="22"
+                    Stroke="#E1E6EF"
+                    StrokeThickness="1"
+                    StrokeShape="RoundRectangle 14">
+
+                    <VerticalStackLayout Spacing="12">
+
+                        <Label
+                            Text="{Binding IsEditing, Converter={StaticResource EditingConverter}}"
+                            FontSize="22"
+                            FontAttributes="Bold"
+                            TextColor="#243247"/>
+
+                        <BoxView
+                            HeightRequest="3"
+                            WidthRequest="45"
+                            HorizontalOptions="Start"
+                            Color="#315EAA"/>
+
+
+                        <!-- NAZWA -->
+
+                        <Label
+                            Text="Nazwa zgłoszenia"
+                            FontAttributes="Bold"
+                            FontSize="13"/>
+
+                        <Entry
+                            Placeholder="Np. Problem z drukarką"
+                            Text="{Binding Name}"
+                            MaxLength="100"
+                            TextColor="#243247"
+                            PlaceholderColor="#8994A5"
+                            BackgroundColor="#F7F9FC"/>
+
+                        <Label
+                            Text="{Binding NameError}"
+                            TextColor="#C62828"
+                            FontSize="12"/>
+
+                        <!-- OPIS -->
+
+                        <Label
+                            Text="Opis problemu"
+                            FontAttributes="Bold"
+                            FontSize="13"/>
+
+                        <Editor
+                            Text="{Binding Description}"
+                            Placeholder="Opisz dokładnie problem..."
+                            HeightRequest="105"
+                            AutoSize="TextChanges"
+                            MaxLength="1000"
+                            TextColor="#243247"
+                            PlaceholderColor="#8994A5"
+                            BackgroundColor="#F7F9FC"/>
+
+                        <Label
+                            Text="{Binding DescriptionError}"
+                            TextColor="#C62828"
+                            FontSize="12"/>
+
+                        <!-- PRIORYTET -->
+
+                        <Label
+                            Text="Priorytet zgłoszenia"
+                            FontAttributes="Bold"
+                            FontSize="13"/>
+
+                        <Picker
+                            Title="Wybierz priorytet"
+                            SelectedItem="{Binding Priority}"
+                            TextColor="#243247"
+                            TitleColor="#8994A5"
+                            BackgroundColor="#F7F9FC">
+
+                            <Picker.Items>
+                                <x:String>Niski</x:String>
+                                <x:String>Średni</x:String>
+                                <x:String>Wysoki</x:String>
+                            </Picker.Items>
+
+                        </Picker>
+
+                        <Label
+                            Text="{Binding PriorityError}"
+                            TextColor="#C62828"
+                            FontSize="12"/>
+
+                        <!-- STATUS -->
+
+                        <Label
+                            Text="Status zgłoszenia"
+                            FontAttributes="Bold"
+                            FontSize="13"/>
+
+                        <Picker
+                            Title="Wybierz status"
+                            SelectedItem="{Binding SelectedStatus}"
+                            TextColor="#243247"
+                            TitleColor="#8994A5"
+                            BackgroundColor="#F7F9FC">
+
+                            <Picker.Items>
+                                <x:String>Nowe</x:String>
+                                <x:String>W trakcie</x:String>
+                                <x:String>Zamknięte</x:String>
+                            </Picker.Items>
+
+                        </Picker>
+
+                        <!-- PRZYCISKI -->
+
+                        <Button
+                            Text="{Binding IsEditing, Converter={StaticResource SaveButtonConverter}}"
+                            Command="{Binding SaveCommand}"
+                            BackgroundColor="#315EAA"
+                            TextColor="White"
+                            FontAttributes="Bold"
+                            CornerRadius="9"
+                            HeightRequest="48"/>
+
+                        <Button
+                            Text="Zmień status"
+                            Command="{Binding ChangeStatusCommand}"
+                            BackgroundColor="#E58A32"
+                            TextColor="White"
+                            FontAttributes="Bold"
+                            CornerRadius="9"
+                            HeightRequest="44"/>
+
+                        <Button
+                            Text="Usuń zgłoszenie"
+                            Command="{Binding DeleteCommand}"
+                            BackgroundColor="#C94B4B"
+                            TextColor="White"
+                            FontAttributes="Bold"
+                            CornerRadius="9"
+                            HeightRequest="44"/>
+
+                        <Button
+                            Text="Wyczyść formularz"
+                            Command="{Binding ClearCommand}"
+                            BackgroundColor="#758195"
+                            TextColor="White"
+                            FontAttributes="Bold"
+                            CornerRadius="9"
+                            HeightRequest="44"/>
+
+                    </VerticalStackLayout>
+
+                </Border>
+
+                <!-- LISTA ZGŁOSZEŃ -->
+
+                <Border
+                    Grid.Column="1"
+                    BackgroundColor="White"
+                    Padding="22"
+                    Stroke="#E1E6EF"
+                    StrokeThickness="1"
+                    StrokeShape="RoundRectangle 14">
+
+                    <Grid
+                        RowDefinitions="Auto,*"
+                        RowSpacing="15">
+
+                        <VerticalStackLayout
+                            Grid.Row="0"
+                            Spacing="5">
+
+                            <Label
+                                Text="Lista zgłoszeń"
+                                FontSize="22"
+                                FontAttributes="Bold"
+                                TextColor="#243247"/>
+
+                            <Label
+                                Text="Wybierz zgłoszenie, aby je edytować."
+                                FontSize="12"
+                                TextColor="#758195"/>
+
+                            <BoxView
+                                HeightRequest="3"
+                                WidthRequest="45"
+                                HorizontalOptions="Start"
+                                Color="#315EAA"/>
+
+                        </VerticalStackLayout>
+
+
+                        <CollectionView
+                            Grid.Row="1"
+                            ItemsSource="{Binding Tickets}"
+                            SelectedItem="{Binding SelectedTicket, Mode=TwoWay}"
+                            SelectionMode="Single">
+
+                            <CollectionView.EmptyView>
+
+                                <VerticalStackLayout
+                                    Padding="25"
+                                    Spacing="10"
+                                    VerticalOptions="Center"
+                                    HorizontalOptions="Center">
+
+                                    <Label
+                                        Text="Brak zgłoszeń"
+                                        FontSize="21"
+                                        FontAttributes="Bold"
+                                        HorizontalTextAlignment="Center"
+                                        TextColor="#758195"/>
+
+                                    <Label
+                                        Text="Dodaj pierwsze zgłoszenie za pomocą formularza."
+                                        FontSize="13"
+                                        HorizontalTextAlignment="Center"
+                                        TextColor="#8994A5"/>
+
+                                </VerticalStackLayout>
+
+                            </CollectionView.EmptyView>
+
+                            <CollectionView.ItemTemplate>
+
+                                <DataTemplate x:DataType="models:Ticket">
+
+                                    <Border
+                                        Padding="17"
+                                        Margin="0,5"
+                                        BackgroundColor="#F8FAFD"
+                                        Stroke="#E1E6EF"
+                                        StrokeThickness="1"
+                                        StrokeShape="RoundRectangle 12">
+
+                                        <VerticalStackLayout Spacing="9">
+
+                                            <Label
+                                                Text="{Binding Name}"
+                                                FontSize="17"
+                                                FontAttributes="Bold"
+                                                TextColor="#243247"/>
+
+                                            <Label
+                                                Text="{Binding Description}"
+                                                FontSize="13"
+                                                TextColor="#66758A"
+                                                LineBreakMode="WordWrap"
+                                                MaxLines="4"/>
+
+                                            <BoxView
+                                                HeightRequest="1"
+                                                Color="#E1E6EF"/>
+
+                                            <Grid
+                                                ColumnDefinitions="*,*"
+                                                ColumnSpacing="8">
+
+                                                <VerticalStackLayout
+                                                    Grid.Column="0"
+                                                    Spacing="3">
+
+                                                    <Label
+                                                        Text="PRIORYTET"
+                                                        FontSize="10"
+                                                        FontAttributes="Bold"
+                                                        TextColor="#8994A5"/>
+
+                                                    <Label
+                                                        Text="{Binding Priority}"
+                                                        FontSize="13"
+                                                        FontAttributes="Bold"
+                                                        TextColor="#315EAA"/>
+
+                                                </VerticalStackLayout>
+
+                                                <VerticalStackLayout
+                                                    Grid.Column="1"
+                                                    Spacing="3">
+
+                                                    <Label
+                                                        Text="STATUS"
+                                                        FontSize="10"
+                                                        FontAttributes="Bold"
+                                                        TextColor="#8994A5"
+                                                        HorizontalTextAlignment="End"/>
+
+                                                    <Label
+                                                        Text="{Binding Status}"
+                                                        FontSize="13"
+                                                        FontAttributes="Bold"
+                                                        TextColor="#23845B"
+                                                        HorizontalTextAlignment="End"/>
+
+                                                </VerticalStackLayout>
+
+                                            </Grid>
+
+                                        </VerticalStackLayout>
+
+                                    </Border>
+
+                                </DataTemplate>
+
+                            </CollectionView.ItemTemplate>
+
+                        </CollectionView>
+
+                    </Grid>
+
+                </Border>
+
+            </Grid>
+
+        </VerticalStackLayout>
+
+    </ScrollView>
+
+</ContentPage>

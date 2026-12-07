@@ -1,0 +1,258 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\source\\repos\\MiniHelpDesk\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0850988B-37E9-4695-8B76-8C4C979708CA}|MiniHelpDesk\\MiniHelpDesk.csproj|c:\\users\\admin\\source\\repos\\minihelpdesk\\minihelpdesk\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0850988B-37E9-4695-8B76-8C4C979708CA}|MiniHelpDesk\\MiniHelpDesk.csproj|solutionrelative:minihelpdesk\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0850988B-37E9-4695-8B76-8C4C979708CA}|MiniHelpDesk\\MiniHelpDesk.csproj|c:\\users\\admin\\source\\repos\\minihelpdesk\\minihelpdesk\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0850988B-37E9-4695-8B76-8C4C979708CA}|MiniHelpDesk\\MiniHelpDesk.csproj|solutionrelative:minihelpdesk\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0850988B-37E9-4695-8B76-8C4C979708CA}|MiniHelpDesk\\MiniHelpDesk.csproj|c:\\users\\admin\\source\\repos\\minihelpdesk\\minihelpdesk\\converters\\savebuttonconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0850988B-37E9-4695-8B76-8C4C979708CA}|MiniHelpDesk\\MiniHelpDesk.csproj|solutionrelative:minihelpdesk\\converters\\savebuttonconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0850988B-37E9-4695-8B76-8C4C979708CA}|MiniHelpDesk\\MiniHelpDesk.csproj|c:\\users\\admin\\source\\repos\\minihelpdesk\\minihelpdesk\\converters\\editingconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0850988B-37E9-4695-8B76-8C4C979708CA}|MiniHelpDesk\\MiniHelpDesk.csproj|solutionrelative:minihelpdesk\\converters\\editingconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0850988B-37E9-4695-8B76-8C4C979708CA}|MiniHelpDesk\\MiniHelpDesk.csproj|c:\\users\\admin\\source\\repos\\minihelpdesk\\minihelpdesk\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0850988B-37E9-4695-8B76-8C4C979708CA}|MiniHelpDesk\\MiniHelpDesk.csproj|solutionrelative:minihelpdesk\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0850988B-37E9-4695-8B76-8C4C979708CA}|MiniHelpDesk\\MiniHelpDesk.csproj|c:\\users\\admin\\source\\repos\\minihelpdesk\\minihelpdesk\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0850988B-37E9-4695-8B76-8C4C979708CA}|MiniHelpDesk\\MiniHelpDesk.csproj|solutionrelative:minihelpdesk\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0850988B-37E9-4695-8B76-8C4C979708CA}|MiniHelpDesk\\MiniHelpDesk.csproj|c:\\users\\admin\\source\\repos\\minihelpdesk\\minihelpdesk\\cqrs\\commandbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0850988B-37E9-4695-8B76-8C4C979708CA}|MiniHelpDesk\\MiniHelpDesk.csproj|solutionrelative:minihelpdesk\\cqrs\\commandbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0850988B-37E9-4695-8B76-8C4C979708CA}|MiniHelpDesk\\MiniHelpDesk.csproj|c:\\users\\admin\\source\\repos\\minihelpdesk\\minihelpdesk\\cqrs\\handlers\\tickethandlers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0850988B-37E9-4695-8B76-8C4C979708CA}|MiniHelpDesk\\MiniHelpDesk.csproj|solutionrelative:minihelpdesk\\cqrs\\handlers\\tickethandlers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0850988B-37E9-4695-8B76-8C4C979708CA}|MiniHelpDesk\\MiniHelpDesk.csproj|c:\\users\\admin\\source\\repos\\minihelpdesk\\minihelpdesk\\cqrs\\queries\\getticketsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0850988B-37E9-4695-8B76-8C4C979708CA}|MiniHelpDesk\\MiniHelpDesk.csproj|solutionrelative:minihelpdesk\\cqrs\\queries\\getticketsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0850988B-37E9-4695-8B76-8C4C979708CA}|MiniHelpDesk\\MiniHelpDesk.csproj|c:\\users\\admin\\source\\repos\\minihelpdesk\\minihelpdesk\\cqrs\\commands\\ticketcommands.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0850988B-37E9-4695-8B76-8C4C979708CA}|MiniHelpDesk\\MiniHelpDesk.csproj|solutionrelative:minihelpdesk\\cqrs\\commands\\ticketcommands.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0850988B-37E9-4695-8B76-8C4C979708CA}|MiniHelpDesk\\MiniHelpDesk.csproj|c:\\users\\admin\\source\\repos\\minihelpdesk\\minihelpdesk\\data\\ticketrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0850988B-37E9-4695-8B76-8C4C979708CA}|MiniHelpDesk\\MiniHelpDesk.csproj|solutionrelative:minihelpdesk\\data\\ticketrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0850988B-37E9-4695-8B76-8C4C979708CA}|MiniHelpDesk\\MiniHelpDesk.csproj|c:\\users\\admin\\source\\repos\\minihelpdesk\\minihelpdesk\\data\\iticketrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0850988B-37E9-4695-8B76-8C4C979708CA}|MiniHelpDesk\\MiniHelpDesk.csproj|solutionrelative:minihelpdesk\\data\\iticketrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0850988B-37E9-4695-8B76-8C4C979708CA}|MiniHelpDesk\\MiniHelpDesk.csproj|c:\\users\\admin\\source\\repos\\minihelpdesk\\minihelpdesk\\validation\\ticketvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0850988B-37E9-4695-8B76-8C4C979708CA}|MiniHelpDesk\\MiniHelpDesk.csproj|solutionrelative:minihelpdesk\\validation\\ticketvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0850988B-37E9-4695-8B76-8C4C979708CA}|MiniHelpDesk\\MiniHelpDesk.csproj|c:\\users\\admin\\source\\repos\\minihelpdesk\\minihelpdesk\\models\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0850988B-37E9-4695-8B76-8C4C979708CA}|MiniHelpDesk\\MiniHelpDesk.csproj|solutionrelative:minihelpdesk\\models\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\MiniHelpDesk\\MiniHelpDesk\\App.xaml",
+              "RelativeDocumentMoniker": "MiniHelpDesk\\App.xaml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\MiniHelpDesk\\MiniHelpDesk\\App.xaml",
+              "RelativeToolTip": "MiniHelpDesk\\App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-07T16:10:40.453Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SaveButtonConverter.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\MiniHelpDesk\\MiniHelpDesk\\Converters\\SaveButtonConverter.cs",
+              "RelativeDocumentMoniker": "MiniHelpDesk\\Converters\\SaveButtonConverter.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\MiniHelpDesk\\MiniHelpDesk\\Converters\\SaveButtonConverter.cs",
+              "RelativeToolTip": "MiniHelpDesk\\Converters\\SaveButtonConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T16:10:04.567Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EditingConverter.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\MiniHelpDesk\\MiniHelpDesk\\Converters\\EditingConverter.cs",
+              "RelativeDocumentMoniker": "MiniHelpDesk\\Converters\\EditingConverter.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\MiniHelpDesk\\MiniHelpDesk\\Converters\\EditingConverter.cs",
+              "RelativeToolTip": "MiniHelpDesk\\Converters\\EditingConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T16:09:35.954Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\MiniHelpDesk\\MiniHelpDesk\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "MiniHelpDesk\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\MiniHelpDesk\\MiniHelpDesk\\MainPage.xaml.cs",
+              "RelativeToolTip": "MiniHelpDesk\\MainPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T16:07:21.745Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\MiniHelpDesk\\MiniHelpDesk\\MainPage.xaml",
+              "RelativeDocumentMoniker": "MiniHelpDesk\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\MiniHelpDesk\\MiniHelpDesk\\MainPage.xaml",
+              "RelativeToolTip": "MiniHelpDesk\\MainPage.xaml",
+              "ViewState": "AgIAAKQBAAAAAAAAAAAQwNEBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-07T16:07:35.729Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\MiniHelpDesk\\MiniHelpDesk\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "MiniHelpDesk\\ViewModels\\MainViewModel.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\MiniHelpDesk\\MiniHelpDesk\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "MiniHelpDesk\\ViewModels\\MainViewModel.cs",
+              "ViewState": "AgIAAH0BAAAAAAAAAAAkwKgBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T16:04:33.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TicketHandlers.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\MiniHelpDesk\\MiniHelpDesk\\CQRS\\Handlers\\TicketHandlers.cs",
+              "RelativeDocumentMoniker": "MiniHelpDesk\\CQRS\\Handlers\\TicketHandlers.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\MiniHelpDesk\\MiniHelpDesk\\CQRS\\Handlers\\TicketHandlers.cs",
+              "RelativeToolTip": "MiniHelpDesk\\CQRS\\Handlers\\TicketHandlers.cs",
+              "ViewState": "AgIAAH8AAAAAAAAAAAAYwKAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T15:34:03.639Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CommandBus.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\MiniHelpDesk\\MiniHelpDesk\\CQRS\\CommandBus.cs",
+              "RelativeDocumentMoniker": "MiniHelpDesk\\CQRS\\CommandBus.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\MiniHelpDesk\\MiniHelpDesk\\CQRS\\CommandBus.cs",
+              "RelativeToolTip": "MiniHelpDesk\\CQRS\\CommandBus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T15:33:16.502Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GetTicketsQuery.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\MiniHelpDesk\\MiniHelpDesk\\CQRS\\Queries\\GetTicketsQuery.cs",
+              "RelativeDocumentMoniker": "MiniHelpDesk\\CQRS\\Queries\\GetTicketsQuery.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\MiniHelpDesk\\MiniHelpDesk\\CQRS\\Queries\\GetTicketsQuery.cs",
+              "RelativeToolTip": "MiniHelpDesk\\CQRS\\Queries\\GetTicketsQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T15:32:36.281Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TicketCommands.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\MiniHelpDesk\\MiniHelpDesk\\CQRS\\Commands\\TicketCommands.cs",
+              "RelativeDocumentMoniker": "MiniHelpDesk\\CQRS\\Commands\\TicketCommands.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\MiniHelpDesk\\MiniHelpDesk\\CQRS\\Commands\\TicketCommands.cs",
+              "RelativeToolTip": "MiniHelpDesk\\CQRS\\Commands\\TicketCommands.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T15:32:08.607Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TicketRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\MiniHelpDesk\\MiniHelpDesk\\Data\\TicketRepository.cs",
+              "RelativeDocumentMoniker": "MiniHelpDesk\\Data\\TicketRepository.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\MiniHelpDesk\\MiniHelpDesk\\Data\\TicketRepository.cs",
+              "RelativeToolTip": "MiniHelpDesk\\Data\\TicketRepository.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAYwHMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T15:31:24.464Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ITicketRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\MiniHelpDesk\\MiniHelpDesk\\Data\\ITicketRepository.cs",
+              "RelativeDocumentMoniker": "MiniHelpDesk\\Data\\ITicketRepository.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\MiniHelpDesk\\MiniHelpDesk\\Data\\ITicketRepository.cs",
+              "RelativeToolTip": "MiniHelpDesk\\Data\\ITicketRepository.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAkwFcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T15:30:09.846Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TicketValidator.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\MiniHelpDesk\\MiniHelpDesk\\Validation\\TicketValidator.cs",
+              "RelativeDocumentMoniker": "MiniHelpDesk\\Validation\\TicketValidator.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\MiniHelpDesk\\MiniHelpDesk\\Validation\\TicketValidator.cs",
+              "RelativeToolTip": "MiniHelpDesk\\Validation\\TicketValidator.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T15:27:40.961Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Ticket.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\MiniHelpDesk\\MiniHelpDesk\\Models\\Ticket.cs",
+              "RelativeDocumentMoniker": "MiniHelpDesk\\Models\\Ticket.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\MiniHelpDesk\\MiniHelpDesk\\Models\\Ticket.cs",
+              "RelativeToolTip": "MiniHelpDesk\\Models\\Ticket.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAowFgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T15:27:13.727Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
